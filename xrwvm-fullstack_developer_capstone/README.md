@@ -1,5 +1,9 @@
 # fullstack_developer_capstone
 
+- **Repository name:** `programowanie_www` (https://github.com/KunickaBarbara78331/programowanie_www), project folder `xrwvm-fullstack_developer_capstone`
+- **Project name:** Full Stack Application Development Capstone Project (`fullstack_developer_capstone`), IBM Full Stack Software Developer, Coursera
+- **Project:** Dealership review portal: Django + React frontend, Node.js/Express + MongoDB dealer and review API, Flask sentiment analysis microservice, Docker, Kubernetes, GitHub Actions CI
+
 Aplikacja Django (backend) + React (frontend), budowana w ramach kursu IBM Full Stack Developer Capstone.
 
 ## Wymagania
@@ -19,8 +23,10 @@ cd server
 
 ```bash
 python3 -m venv djangoenv
-source djangoenv/bin/activate        # Windows: djangoenv\Scripts\activate
+source djangoenv/bin/activate
 ```
+
+Na Windows: `djangoenv\Scripts\activate`.
 
 Po aktywacji w prompcie pojawi się `(djangoenv)`. Ten krok powtarzasz w każdym nowym terminalu (samo `source ...`).
 
@@ -75,7 +81,7 @@ Aplikacja działa pod adresem <http://127.0.0.1:8000/>.
 ## Uruchomienie w PyCharm
 
 1. **Settings → Project → Python Interpreter → Add Interpreter → Add Local Interpreter → Select existing**
-   i wskaż `server/djangoenv/bin/python` (najpierw wykonaj kroki 1–2 powyżej).
+   i wskaż `server/djangoenv/bin/python` (najpierw wykonaj kroki 1-2 powyżej).
 2. **Run → Edit Configurations → + → Django Server**:
    - Python interpreter: `djangoenv` z punktu 1,
    - Working directory: katalog `server`,
@@ -83,14 +89,14 @@ Aplikacja działa pod adresem <http://127.0.0.1:8000/>.
 3. Kliknij ▶️ Run.
 
 Komunikat *„Django is not importable in this environment”* oznacza, że wybrany jest zły interpreter
-(np. pusty `.venv` utworzony automatycznie przez PyCharm) — wróć do punktu 1.
+(np. pusty `.venv` utworzony automatycznie przez PyCharm), wróć do punktu 1.
 
 ## Najczęstsze problemy
 
 | Objaw                                   | Przyczyna / rozwiązanie                                          |
 |-----------------------------------------|------------------------------------------------------------------|
-| `ModuleNotFoundError: No module named 'django'` | Nieaktywny venv — `source djangoenv/bin/activate`          |
-| `can't open file 'manage.py'`           | Zły katalog — przejdź do `server/`                               |
-| `TemplateDoesNotExist: index.html`      | Brak builda Reacta — krok 3                                      |
-| `/login` lub `/register` pokazuje starą wersję | Nie przebudowano frontendu po zmianach — `npm run build`  |
-| `no such table: auth_user`              | Brak migracji — krok 4                                           |
+| `ModuleNotFoundError: No module named 'django'` | Nieaktywny venv: `source djangoenv/bin/activate`          |
+| `can't open file 'manage.py'`           | Zły katalog: przejdź do `server/`                               |
+| `TemplateDoesNotExist: index.html`      | Brak builda Reacta: krok 3                                      |
+| `/login` lub `/register` pokazuje starą wersję | Nie przebudowano frontendu po zmianach: `npm run build`  |
+| `no such table: auth_user`              | Brak migracji: krok 4                                           |
