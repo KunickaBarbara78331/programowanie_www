@@ -1,7 +1,4 @@
-version: '3.9'
-
 services:
-  # Mongodb service
   mongo_db:
     container_name: db_container
     image: mongo:latest
@@ -11,7 +8,6 @@ services:
     volumes:
       - mongo_data:/data/db
 
-  # Node api service
   api:
     image: nodeapp
     ports:
